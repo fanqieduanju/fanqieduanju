@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'siokvnvz.cc', 
+	'bphvebdo.cc', 
 ];                                                                                                                  
 
 var JumpPage="https://bi62v75m.cc";
